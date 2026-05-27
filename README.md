@@ -39,3 +39,23 @@ CRUD employees
  En el repositorio se incluye el archivo
 
  - INVEX-Employees.postman_collection.json
+
+## 🐳 Docker Setup
+
+Este proyecto está "dockerizado" para facilitar su despliegue y desarrollo.
+
+### Requisitos previos
+- [Docker Desktop](https://docker.com) instalado.
+- Docker Compose (incluido en Docker Desktop).
+
+### Pasos para iniciar
+1. **Construir la imagen:**
+  mvn clean package -> Para generar el jar, este se ejecuta en una terminal en la raiz del proyecto
+  docker compose up --build   -> Para levantar el proyecto en docker  este se ejecuta en una terminal en la raiz del proyecto
+
+La aplicación estará disponible en  `http://localhost:8080`.
+
+
+
+
+
